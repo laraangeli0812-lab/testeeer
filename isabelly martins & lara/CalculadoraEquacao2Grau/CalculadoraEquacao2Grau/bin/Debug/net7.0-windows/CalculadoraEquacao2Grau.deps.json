@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v7.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v7.0": {
+      "CalculadoraEquacao2Grau/1.0.0": {
+        "runtime": {
+          "CalculadoraEquacao2Grau.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CalculadoraEquacao2Grau/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
